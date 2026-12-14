@@ -1,0 +1,23 @@
+{
+  "downloaded_on": "2026-10-26",
+  "files": {
+    "labels_koi.csv": {
+      "rows_total": 9564,
+      "rows_labeled": 7587,
+      "class_counts": {
+        "0.0": 4839,
+        "1.0": 2748
+      },
+      "sha256": "e016ae7a5cac32b8a272124e4919b97b7b038ccba866a68a470e907731b82aaf"
+    },
+    "labels_toi.csv": {
+      "rows_total": 8151,
+      "rows_labeled": 2836,
+      "class_counts": {
+        "1.0": 1421,
+        "0.0": 1415
+      },
+      "sha256": "deabb8964624c5890bfd8038ce6d788f9d72208a9714beab78fdd0f37dad9251"
+    }
+  }
+}
